@@ -1,0 +1,105 @@
+<!doctype html><html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Afiya — Fashion • Flowers & Gifts (Light)</title>
+<meta name="description" content="Afiya multi-store: Fashion & Flowers — elegan, mewah, fairy & nature.">
+<link rel="preload" as="image" href="assets/img/">
+<link rel="stylesheet" href="assets/css/style.min.css">
+</head><body>
+<div class="topbar"><div class="container"><span>✨ Afiya — Fashion • Flowers & Gifts • Same-day Jakarta</span><div><a class="link" href="#contact" onclick="show('contact')">Kontak</a><a class="link" href="#home" onclick="show('home')">Keranjang</a></div></div></div>
+<header class="header container">
+  <div class="brand">
+    <img src="assets/img/" alt="Logo Afiya" class="logo" loading="eager">
+    <div><h1>Afiya</h1><p>Fashion • Flowers & Gifts</p></div>
+  </div>
+  <nav class="nav">
+    <a href="#home" onclick="show('home')">Home</a>
+    <a href="#fashion" onclick="show('fashion')">Fashion</a>
+    <a href="#flowers" onclick="show('flowers')">Flowers & Gifts</a>
+    <a href="#about" onclick="show('about')">About</a>
+    <a href="#contact" onclick="show('contact')">Contact</a>
+  </nav>
+  <button id="cartButton" class="cart-button" aria-label="Buka keranjang"><span class="cart-count" id="cartCount">0</span>🛍️</button>
+</header>
+
+<section data-view="home" id="home" class="hero"><div class="container hero-inner">
+  <div>
+    <h2>Elegan • Mewah • Fairy & Nature</h2>
+    <p>Satu brand, dua dunia: Fashion modern berbalut rose‑gold dan rangkaian Flowers & Custom Gifts yang hangat & estetik.</p>
+    <div class="tabbar"><a class="btn primary" href="#fashion" onclick="show('fashion')">Belanja Fashion</a><a class="btn ghost" href="#flowers" onclick="show('flowers')">Belanja Flowers & Gifts</a></div>
+    <div class="address">📍 jl. bougenvil no.15, jakarta • <a class="link" href="https://maps.google.com/?q=jl.+bougenvil+no.15,+jakarta" target="_blank" rel="noopener">Lihat peta</a></div>
+  </div>
+  <div><img src="assets/img/" alt="Buket bunga aesthetic" class="hero-img" loading="eager"></div>
+</div></section>
+
+<section data-view="fashion" id="fashion" class="section container" style="display:none">
+  <div class="section-head"><h3>Fashion Terbaru</h3><p>Lookbook elegan dengan sentuhan rose-gold.</p></div>
+  <div class="slider" data-slider>
+    <button class="slider-nav prev" data-prev aria-label="Sebelumnya">‹</button>
+    <div class="slides" data-slides>
+      <div class="slide"><img src="assets/svg/dress1.svg" alt="Gaun Rosé"><div class="slide-meta"><h4>Gaun Rosé</h4><p>IDR 450.000</p><button class="btn add" data-product='{"id":"f1","name":"Gaun Rosé","price":450000,"img":"assets/svg/dress1.svg"}'>+ Keranjang</button></div></div>
+      <div class="slide"><img src="assets/svg/dress2.svg" alt="Set Silk Blush"><div class="slide-meta"><h4>Set Silk Blush</h4><p>IDR 520.000</p><button class="btn add" data-product='{"id":"f2","name":"Set Silk Blush","price":520000,"img":"assets/svg/dress2.svg"}'>+ Keranjang</button></div></div>
+      <div class="slide"><img src="assets/svg/dress3.svg" alt="Midi Satin Dawn"><div class="slide-meta"><h4>Midi Satin Dawn</h4><p>IDR 480.000</p><button class="btn add" data-product='{"id":"f3","name":"Midi Satin Dawn","price":480000,"img":"assets/svg/dress3.svg"}'>+ Keranjang</button></div></div>
+      <div class="slide"><img src="assets/svg/hampers.svg" alt="Cape Pearl"><div class="slide-meta"><h4>Cape Pearl</h4><p>IDR 390.000</p><button class="btn add" data-product='{"id":"f4","name":"Cape Pearl","price":390000,"img":"assets/svg/hampers.svg"}'>+ Keranjang</button></div></div>
+      <div class="slide"><img src="assets/svg/dress2.svg" alt="Blazer Mauve"><div class="slide-meta"><h4>Blazer Mauve</h4><p>IDR 570.000</p><button class="btn add" data-product='{"id":"f5","name":"Blazer Mauve","price":570000,"img":"assets/svg/dress2.svg"}'>+ Keranjang</button></div></div>
+    </div>
+    <button class="slider-nav next" data-next aria-label="Berikutnya">›</button>
+  </div>
+  <div class="grid">
+    <article class="card"><img loading="lazy" src="assets/svg/dress1.svg" alt="Gaun Rosé"><div class="card-body"><h4>Gaun Rosé</h4><p class="price">IDR 450.000</p><button class="btn add" data-product='{"id":"fc1","name":"Gaun Rosé","price":450000,"img":"assets/svg/dress1.svg"}'>Tambah ke Keranjang</button></div></article>
+    <article class="card"><img loading="lazy" src="assets/svg/dress3.svg" alt="Midi Satin Dawn"><div class="card-body"><h4>Midi Satin Dawn</h4><p class="price">IDR 480.000</p><button class="btn add" data-product='{"id":"fc2","name":"Midi Satin Dawn","price":480000,"img":"assets/svg/dress3.svg"}'>Tambah ke Keranjang</button></div></article>
+    <article class="card"><img loading="lazy" src="assets/svg/dress2.svg" alt="Set Silk Blush"><div class="card-body"><h4>Set Silk Blush</h4><p class="price">IDR 520.000</p><button class="btn add" data-product='{"id":"fc3","name":"Set Silk Blush","price":520000,"img":"assets/svg/dress2.svg"}'>Tambah ke Keranjang</button></div></article>
+    <article class="card"><img loading="lazy" src="assets/svg/hampers.svg" alt="Cape Pearl"><div class="card-body"><h4>Cape Pearl</h4><p class="price">IDR 390.000</p><button class="btn add" data-product='{"id":"fc4","name":"Cape Pearl","price":390000,"img":"assets/svg/hampers.svg"}'>Tambah ke Keranjang</button></div></article>
+  </div>
+</section>
+
+<section data-view="flowers" id="flowers" class="section container" style="display:none">
+  <div class="section-head"><h3>Afiya Atelier — Flowers & Gifts</h3><p>Fairy & nature vibes dengan warna rose‑gold yang hangat.</p></div>
+  <div class="slider" data-slider>
+    <button class="slider-nav prev" data-prev aria-label="Sebelumnya">‹</button>
+    <div class="slides" data-slides>
+      <div class="slide"><img loading="lazy" src="assets/img/" alt="Mawar Pink Premium"><div class="slide-meta"><h4>Mawar Pink Premium</h4><p>IDR 650.000</p><button class="btn add" data-product='{"id":"p1","name":"Mawar Pink Premium","price":650000,"img":"assets/img/"}'>+ Keranjang</button></div></div>
+      <div class="slide"><img loading="lazy" src="assets/img/" alt="Basket Sunshine Garden"><div class="slide-meta"><h4>Basket Sunshine Garden</h4><p>IDR 590.000</p><button class="btn add" data-product='{"id":"p2","name":"Basket Sunshine Garden","price":590000,"img":"assets/img/"}'>+ Keranjang</button></div></div>
+      <div class="slide"><img loading="lazy" src="assets/img/" alt="Newspaper Chic Bouquet"><div class="slide-meta"><h4>Newspaper Chic Bouquet</h4><p>IDR 520.000</p><button class="btn add" data-product='{"id":"p3","name":"Newspaper Chic Bouquet","price":520000,"img":"assets/img/"}'>+ Keranjang</button></div></div>
+      <div class="slide"><img loading="lazy" src="assets/img/" alt="Studio Pastel Selection"><div class="slide-meta"><h4>Studio Pastel Selection</h4><p>IDR 480.000</p><button class="btn add" data-product='{"id":"p4","name":"Studio Pastel Selection","price":480000,"img":"assets/img/"}'>+ Keranjang</button></div></div>
+      <div class="slide"><img loading="lazy" src="assets/img/" alt="Rose & Lily Harmony"><div class="slide-meta"><h4>Rose & Lily Harmony</h4><p>IDR 630.000</p><button class="btn add" data-product='{"id":"p5","name":"Rose & Lily Harmony","price":630000,"img":"assets/img/"}'>+ Keranjang</button></div></div>
+    </div>
+    <button class="slider-nav next" data-next aria-label="Berikutnya">›</button>
+  </div>
+  <div class="grid">
+    <article class="card"><img loading="lazy" src="assets/img/" alt="Mawar Juliet Rosé"><div class="card-body"><h4>Mawar Juliet Rosé</h4><p class="price">IDR 550.000</p><button class="btn add" data-product='{"id":"c1","name":"Mawar Juliet Rosé","price":550000,"img":"assets/img/"}'>Tambah ke Keranjang</button></div></article>
+    <article class="card"><img loading="lazy" src="assets/img/" alt="Wicker Pastel Basket"><div class="card-body"><h4>Wicker Pastel Basket</h4><p class="price">IDR 590.000</p><button class="btn add" data-product='{"id":"c2","name":"Wicker Pastel Basket","price":590000,"img":"assets/img/"}'>Tambah ke Keranjang</button></div></article>
+    <article class="card"><img loading="lazy" src="assets/img/" alt="Newspaper Mauve"><div class="card-body"><h4>Newspaper Mauve</h4><p class="price">IDR 520.000</p><button class="btn add" data-product='{"id":"c3","name":"Newspaper Mauve","price":520000,"img":"assets/img/"}'>Tambah ke Keranjang</button></div></article>
+    <article class="card"><img loading="lazy" src="assets/img/" alt="Studio Pastel Mix"><div class="card-body"><h4>Studio Pastel Mix</h4><p class="price">IDR 480.000</p><button class="btn add" data-product='{"id":"c4","name":"Studio Pastel Mix","price":480000,"img":"assets/img/"}'>Tambah ke Keranjang</button></div></article>
+    <article class="card"><img loading="lazy" src="assets/img/" alt="Rose Lily Harmony"><div class="card-body"><h4>Rose Lily Harmony</h4><p class="price">IDR 630.000</p><button class="btn add" data-product='{"id":"c5","name":"Rose Lily Harmony","price":630000,"img":"assets/img/"}'>Tambah ke Keranjang</button></div></article>
+  </div>
+</section>
+
+<section data-view="about" id="about" class="section container" style="display:none">
+  <div class="section-head"><h3>Tentang Afiya</h3><p>Satu nama untuk dua passion: fashion & flowers.</p></div>
+  <p>Kami merayakan keanggunan lewat potongan busana modern dan rangkaian bunga yang hangat. Nuansa <strong>rose‑gold</strong>, tekstur lembut, dan detail nature menjadi bahasa visual kami.</p>
+</section>
+
+<section data-view="contact" id="contact" class="section container" style="display:none">
+  <div class="section-head"><h3>Kritik & Saran</h3><p>Kami selalu ingin lebih baik untukmu. Tinggalkan pesan ya ✨</p></div>
+  <form id="feedbackForm" class="form">
+    <div class="grid-2">
+      <label>Nama<input type="text" name="name" placeholder="Nama kamu" required></label>
+      <label>Email<input type="email" name="email" placeholder="email@contoh.com" required></label>
+    </div>
+    <label>Pesan<textarea name="message" rows="5" placeholder="Tulis kritik & saran..." required></textarea></label>
+    <div class="form-actions"><button type="submit" class="btn primary">Kirim</button>
+      <small class="muted">Atau email: <a href="mailto:hello@afiyaatelier.id">hello@afiyaatelier.id</a></small>
+    </div>
+  </form>
+</section>
+
+<footer class="footer"><div class="container foot-inner">
+  <div><h4>Afiya</h4><p>📍 jl. bougenvil no.15, jakarta</p></div>
+  <div class="socials"><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a> • <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a> • <a href="#" target="_blank" rel="noopener">TikTok</a></div>
+  <div class="tiny">© <span id="year"></span> Afiya — crafted with love.</div>
+</div></footer>
+
+<aside id="cartDrawer" class="cart"><div class="cart-head"><h4>Keranjang</h4><button class="close" id="closeCart" aria-label="Tutup">×</button></div><ul id="cartItems" class="cart-items"></ul><div class="cart-foot"><div class="cart-total">Total: <span id="cartTotal">IDR 0</span></div><button id="checkoutBtn" class="btn primary full">Checkout</button></div></aside>
+
+<script src="assets/js/app.min.js" defer></script>
+</body></html>
